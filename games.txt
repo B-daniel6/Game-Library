@@ -1,0 +1,5 @@
+The Witcher 3: Wild Hunt|CD Projekt Red|RPG|150.5|39.99|2015
+Cyberpunk 2077|CD Projekt Red|RPG|80.0|59.99|2020
+The Sims 4|Maxis|Simulation|200.0|39.99|2014
+Call of Duty: Modern Warfare|Activision|FPS|120.0|59.99|2019
+Stardew Valley|ConcernedApe|Simulation|300.0|14.99|2016
